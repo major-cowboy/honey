@@ -2,6 +2,8 @@ services:
   cowboy-honey:
     build: .
     container_name: cowboy-honey
+    environment:
+      - "__VITE_ADDITIONAL_SERVER_ALLOWED_HOSTS=fedora"
     ports:
       - "4173:4173"
     volumes:
