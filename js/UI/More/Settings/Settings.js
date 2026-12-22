@@ -1,17 +1,20 @@
 import App from "../../../App";
 import { addOnOffTile, addOptionsTile } from "./tiles";
 import * as EVENTS from "./events"
+import EditLinks from "./EditLinks"
 
 
 export default class Settings {
 	constructor() {
 		this.app = new App()
 		this.config = this.app.config
+		this.editLinks = new EditLinks()
 	}
 
 	init() {
 		this.checkLocalStorage()
 		this.initSettings()
+		this.editLinks.init()
 	}
 
 	initSettings() {

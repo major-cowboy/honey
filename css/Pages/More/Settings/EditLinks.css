@@ -1,0 +1,147 @@
+/* Edit Links Module */
+
+#edit-links-container {
+	margin: 0 16px 16px;
+}
+
+.edit-header {
+	display: flex;
+	align-items: center;
+	padding: 12px 16px;
+	background: var(--bg2);
+	border-radius: 16px 16px 0 0;
+	border: 1px solid var(--border, #3333);
+}
+
+.edit-header span {
+	font-weight: 600;
+	font-size: 14px;
+	color: var(--muted-foreground, #888);
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+}
+
+.edit-col-name { flex: 1.5; }
+.edit-col-href { flex: 2.5; }
+.edit-col-desc { flex: 1.5; }
+.edit-col-icon { flex: 1; }
+.edit-col-actions { flex: 0.5; text-align: center; }
+
+.edit-row {
+	display: flex;
+	align-items: center;
+	padding: 8px 16px;
+	background: var(--bg2);
+	border: 1px solid var(--border, #3333);
+	border-top: none;
+	gap: 8px;
+	transition: background .2s;
+}
+
+.edit-row:last-child {
+	border-radius: 0 0 16px 16px;
+}
+
+.edit-row:hover {
+	background: var(--hover, #ffffff0a);
+}
+
+.edit-input {
+	background: var(--card, #ffffff08);
+	border: 1px solid var(--border, #5555);
+	border-radius: 8px;
+	padding: 8px 12px;
+	color: var(--foreground, #fff);
+	font-size: 14px;
+	font-family: inherit;
+	outline: none;
+	transition: border-color .2s, background .2s;
+}
+
+.edit-input:focus {
+	border-color: var(--accent, #68f);
+	background: var(--card, #ffffff10);
+}
+
+.edit-input::placeholder {
+	color: var(--muted-foreground, #666);
+}
+
+.edit-name { flex: 1.5; min-width: 120px; }
+.edit-href { flex: 2.5; min-width: 200px; }
+.edit-desc { flex: 1.5; min-width: 120px; }
+.edit-icon { flex: 1; min-width: 100px; }
+
+.edit-delete-btn {
+	flex: 0.5;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 8px;
+	border-radius: 8px;
+	transition: background .2s;
+	min-width: 40px;
+}
+
+.edit-delete-btn:hover {
+	background: #f4433633;
+}
+
+.edit-delete-btn i {
+	color: #f44336;
+	font-size: 20px;
+}
+
+.edit-add-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 12px;
+	margin: 8px 0;
+	background: var(--bg2);
+	border: 2px dashed var(--border, #5555);
+	border-radius: 12px;
+	color: var(--muted-foreground, #888);
+	font-size: 14px;
+	transition: background .2s, border-color .2s;
+}
+
+.edit-add-btn:hover {
+	background: var(--hover, #ffffff0a);
+	border-color: var(--accent, #68f);
+	color: var(--accent, #68f);
+}
+
+.edit-save-btn {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 14px 24px;
+	margin: 16px auto;
+	background: var(--accent, #68f);
+	color: #fff;
+	border-radius: 12px;
+	font-size: 16px;
+	font-weight: 600;
+	transition: opacity .2s, background .3s;
+	max-width: 300px;
+}
+
+.edit-save-btn:hover {
+	opacity: 0.9;
+}
+
+.edit-save-btn i {
+	font-size: 20px;
+}
+
+.edit-empty {
+	padding: 24px;
+	text-align: center;
+	color: var(--muted-foreground, #666);
+	background: var(--bg2);
+	border-radius: 16px;
+	margin: 8px 0;
+}
