@@ -1,9 +1,9 @@
 services:
   honey:
-    image: ghcr.io/major-cowboy/honey:latest
+    build: .
     container_name: honey
-    restart: unless-stopped
-    volumes:
-      - ./config:/app/dist/config
     ports:
       - "4173:4173"
+    volumes:
+      - ./config:/app/dist/config
+    restart: unless-stopped
