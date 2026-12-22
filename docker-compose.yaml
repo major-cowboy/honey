@@ -1,7 +1,7 @@
 services:
-  honey:
+  cowboy-honey:
     build: .
-    container_name: honey
+    container_name: cowboy-honey
     ports:
       - "4173:4173"
     volumes:
